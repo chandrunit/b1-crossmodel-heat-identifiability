@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Cross-model consensus is not enough: code for identifiability and power analysis of wheat heat-stress responses with differentiable crop models"
+authors:
+  - name: "Sharena"
+    affiliation: "Sapthagiri NPS University, Bengaluru, India"
+  - name: "Shaviya M L"
+    affiliation: "Sapthagiri NPS University, Bengaluru, India"
+  - family-names: "N"
+    given-names: "Chandiraprakash"
+    orcid: "https://orcid.org/0000-0003-4276-0289"
+    affiliation: "Sapthagiri NPS University, Bengaluru, India"
+version: "1.0.0"
+date-released: "2026-12-11"
+license: MIT
+keywords: [wheat, heat stress, anthesis, differentiable crop model, identifiability, WOFOST, CY-Bench]

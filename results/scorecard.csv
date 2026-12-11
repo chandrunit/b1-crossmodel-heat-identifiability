@@ -1,0 +1,19 @@
+,IN,ES,US
+region-years,1125,593,975
+regions,71,37,52
+hot days >31°C (%),6.1,0.1,3.8
+"corr(T, water)",-0.58,-0.52,-0.14
+warmth δ M1→M3 (WOFOST),+0.07→+0.28,+0.01→+0.04,-0.05→+0.13
+sign flip,False,False,True
+models agree,True,True,True
+heat improves test (both),False,True,False
+enough hot days,True,False,True
+DISCOVERY CLAIM,False,False,False
+false-discovery rate (A=0),0.2,0.0,0.2
+"biased claims, A>0 (claimed but onset off by >1.5 °C)",0.05,0.0,0.1
+power A=0.25,0.0,0.0,0.0
+power A=0.5,0.0,0.0,0.0
+power A=1.0,0.0,0.0,0.0
+power A=2.0,0.0,0.0,0.0
+MDE (A),> 2.0,> 2.0,> 2.0
+mean loss in hit seasons at MDE (%),—,—,—

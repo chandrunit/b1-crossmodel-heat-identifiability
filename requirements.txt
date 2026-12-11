@@ -1,0 +1,9 @@
+diffwofost==0.5.0
+pcse==6.1.0
+torchcrop==1.1.1
+torch
+numpy
+scipy
+matplotlib
+remotezip
+pysr
